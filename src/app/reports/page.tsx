@@ -48,6 +48,11 @@ const reports = [
     type: "Supervisor meeting report",
     href: "/downloads/meeting-4-2026-11-13-a19be20f5a.pdf",
   },
+  {
+    title: "Meeting #5",
+    type: "Supervisor meeting report",
+    href: "/downloads/meeting-5-2026-11-27-cfa6f98ad5.pdf",
+  },
 ];
 
 export default function ReportsPage() {
